@@ -1,0 +1,7 @@
+
+.env
+DB_HOST=localhost
+DB_USER=postgres
+DB_PASSWORD=secret
+DB_NAME=todoapp
+DB_PORT=5432
